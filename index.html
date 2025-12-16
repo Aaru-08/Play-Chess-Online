@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Chess Arena</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/gh/niklasf/stockfish.js/stockfish.js"></script>
+<script src="https://unpkg.com/chessboardjs@1.0.0/www/js/chessboard.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.13.4/chess.min.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>♟️ AI Chess Arena</header>
+<div class="container">
+  <div class="card setup">
+    <input type="text" placeholder="Enter your name (optional)">
+    <select>
+      <option>Classic</option>
+      <option>Blitz</option>
+      <option>Bullet</option>
+    </select>
+    <div class="difficulty">
+      <button class="active">Easy</button>
+      <button>Medium</button>
+      <button>Hard</button>
+      <button>PRO 🔥</button>
+    </div>
+    <button class="start-btn">Start Game</button>
+  </div>
+  <div class="card"><div id="board"></div></div>
+  <div class="card">
+    <div class="affiliate">
+      <img src="assets/logo.png" alt="Chess Product">
+      <div>
+        <div>Premium Chess Board</div>
+        <a href="#" target="_blank">View on Amazon</a>
+      </div>
+    </div>
+    <div style="height:14px"></div>
+    <div class="ad-box">Ad Space (Safe placeholder)</div>
+  </div>
+</div>
+<footer>AI powered by Stockfish • No signup required • Automated Chess Experience</footer>
+</body>
+</html>
